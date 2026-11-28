@@ -6,7 +6,7 @@ Keep a recoverable version of your Windows projects. GHOST//05 schedules encrypt
 
 [Download Free 0.24.3](https://github.com/mk203111-mk/GHOST05/releases/download/v0.24.3/GHOST05-0.24.3-Free-win-x64.zip) · [Personal · €7.99 once](https://payhip.com/b/B8dhp) · [Emergency recovery kit](https://github.com/mk203111-mk/GHOST05/releases/download/v0.24.3/GHOST05-0.24.3-recovery-kit-win-x64.zip) · [SHA-256 checksums](https://github.com/mk203111-mk/GHOST05/releases/download/v0.24.3/SHA256SUMS.txt)
 
-The Free download links become available when the prepared v0.24.3 release is published. Until then, see the [existing releases](https://github.com/mk203111-mk/GHOST05/releases).
+Free is also available on [itch.io](https://mk203111-mk.itch.io/ghost05-free) without payment.
 
 ![GHOST//05 Free 0.24.3 — actual English interface](https://github.com/mk203111-mk/GHOST05/releases/download/v0.24.3/overview-dark-en.png)
 
